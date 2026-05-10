@@ -1,0 +1,13 @@
+{
+  "name": "plautomation",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.1",
+    "@types/node": "^20.11.1",
+    "typescript": "^5.2.2"
+  }
+}
