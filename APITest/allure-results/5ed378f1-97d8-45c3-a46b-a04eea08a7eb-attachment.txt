@@ -1,0 +1,46 @@
+{
+  bookingid: 1157,
+  booking: {
+    firstname: 'John',
+    lastname: 'Doe',
+    totalprice: 1000,
+    depositpaid: true,
+    bookingdates: { checkin: '2024-01-01', checkout: '2024-01-05' },
+    additionalneeds: 'Breakfast'
+  }
+}
+{
+  'content-length': '197',
+  'content-type': 'application/json; charset=utf-8',
+  date: 'Sat, 25 Apr 2026 16:53:00 GMT',
+  etag: 'W/"c5-9+vSgILwMdHF6/ImF4ZZ8Eq928A"',
+  nel: '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}',
+  'report-to': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=rl5uNFloTxZ2Hpw868ZW0oS6rg1bxkEmkwskfur4hKU%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1777135980"}],"max_age":3600}',
+  'reporting-endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=rl5uNFloTxZ2Hpw868ZW0oS6rg1bxkEmkwskfur4hKU%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1777135980"',
+  server: 'Heroku',
+  via: '1.1 heroku-router',
+  'x-powered-by': 'Express'
+}
+[
+  { name: 'Content-Length', value: '197' },
+  { name: 'Content-Type', value: 'application/json; charset=utf-8' },
+  { name: 'Date', value: 'Sat, 25 Apr 2026 16:53:00 GMT' },
+  { name: 'Etag', value: 'W/"c5-9+vSgILwMdHF6/ImF4ZZ8Eq928A"' },
+  {
+    name: 'Nel',
+    value: '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+  },
+  {
+    name: 'Report-To',
+    value: '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=rl5uNFloTxZ2Hpw868ZW0oS6rg1bxkEmkwskfur4hKU%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1777135980"}],"max_age":3600}'
+  },
+  {
+    name: 'Reporting-Endpoints',
+    value: 'heroku-nel="https://nel.heroku.com/reports?s=rl5uNFloTxZ2Hpw868ZW0oS6rg1bxkEmkwskfur4hKU%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1777135980"'
+  },
+  { name: 'Server', value: 'Heroku' },
+  { name: 'Via', value: '1.1 heroku-router' },
+  { name: 'X-Powered-By', value: 'Express' }
+]
+200
+OK

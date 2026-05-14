@@ -1,0 +1,18 @@
+Booking ID: 2587
+Response JSON: {
+  bookingid: 2587,
+  booking: {
+    firstname: 'John',
+    lastname: 'Doe',
+    totalprice: 1000,
+    depositpaid: true,
+    bookingdates: { checkin: '2026-04-27', checkout: '2026-04-27' },
+    additionalneeds: 'Breakfast'
+  }
+}
+200
+OK
+Auth Token: 90b703debb9808c
+Delete Response JSON: Created
+Delete json status is:  201
+Delete json status text is:  Created

@@ -1,0 +1,38 @@
+{
+  id: 8459704,
+  name: 'John  MichaelX6',
+  email: 'john5835@gmail.com',
+  gender: 'male',
+  status: 'active'
+}
+Patch response is :  {
+  id: 8459704,
+  name: 'John  MichaelX6 updated',
+  email: 'john5835@gmail.com',
+  gender: 'male',
+  status: 'active'
+}
+Delete response is :  APIResponse: 204 No Content
+  Date: Wed, 06 May 2026 07:47:44 GMT
+  Connection: keep-alive
+  Cache-Control: no-cache
+  content-security-policy-report-only: default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-ImxHR0S6guowc6ZFJ6zSwQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+  feature-policy: camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'
+  referrer-policy: strict-origin-when-cross-origin
+  strict-transport-security: max-age=63072000; includeSubDomains
+  vary: Origin
+  x-content-type-options: nosniff
+  x-frame-options: SAMEORIGIN
+  x-permitted-cross-domain-policies: none
+  x-ratelimit-limit: 90
+  x-ratelimit-remaining: 88
+  x-ratelimit-reset: 2
+  x-request-id: a0b7d7f0-de78-4c75-a0bb-0af53bc67456
+  x-runtime: 0.113524
+  x-xss-protection: 0
+  cf-cache-status: DYNAMIC
+  Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+  Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=DBmWod0Ag1ZVTgBS7Gz0dPkjGFbfRXx7q9mPUuJ8Otgi63ZdnNe736dzMDChcU%2BihckfUt%2FvhWNXsAm302LfY4Z70Q2Eosd3MBjuVSE9ILADjTX%2F5Pj2tbrPhY1f37FVAHYbwhFQrvymw%2Bk%3D"}]}
+  Server: cloudflare
+  CF-RAY: 9f7660e8bb1c7fd4-MAA
+  alt-svc: h3=":443"; ma=86400

@@ -1,0 +1,14 @@
+{
+  id: 8459698,
+  name: 'John  MichaelX6',
+  email: 'john5862@gmail.com',
+  gender: 'male',
+  status: 'active'
+}
+Patch response is :  {
+  id: 8459698,
+  name: 'John  MichaelX6 updated',
+  email: 'john5862@gmail.com',
+  gender: 'male',
+  status: 'active'
+}

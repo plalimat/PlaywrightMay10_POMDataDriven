@@ -1,0 +1,25 @@
+Auth Token: undefined
+Booking ID: 424
+Response JSON: {
+  bookingid: 424,
+  booking: {
+    firstname: 'John',
+    lastname: 'Doe',
+    totalprice: 1000,
+    depositpaid: true,
+    bookingdates: { checkin: '2024-01-01', checkout: '2024-01-05' },
+    additionalneeds: 'Breakfast'
+  }
+}
+200
+OK
+Auth Response JSON: { token: '4af31c76243e19c' }
+Auth Token: 4af31c76243e19c
+Updated Response JSON: {
+  firstname: 'John_upd',
+  lastname: 'Doe_upd',
+  totalprice: 1001,
+  depositpaid: true,
+  bookingdates: { checkin: '2024-01-01', checkout: '2024-01-05' },
+  additionalneeds: 'Breakfast'
+}

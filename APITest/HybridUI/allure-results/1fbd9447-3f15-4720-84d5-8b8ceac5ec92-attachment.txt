@@ -1,0 +1,13 @@
+Response JSON: {
+  bookingid: 2411,
+  booking: {
+    firstname: 'Jim',
+    lastname: 'Brown',
+    totalprice: 111,
+    depositpaid: true,
+    bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+    additionalneeds: 'Breakfast'
+  }
+}
+Booking ID: 2411
+Booking details page loaded for booking ID: 2411

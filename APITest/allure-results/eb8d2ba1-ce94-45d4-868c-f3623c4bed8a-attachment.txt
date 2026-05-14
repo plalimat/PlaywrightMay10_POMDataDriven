@@ -1,0 +1,14 @@
+Auth Token: undefined
+Response JSON: {
+  bookingid: 3721,
+  booking: {
+    firstname: 'John',
+    lastname: 'Doe',
+    totalprice: 1000,
+    depositpaid: true,
+    bookingdates: { checkin: '2026-04-27', checkout: '2026-04-27' },
+    additionalneeds: 'Breakfast'
+  }
+}
+200
+OK

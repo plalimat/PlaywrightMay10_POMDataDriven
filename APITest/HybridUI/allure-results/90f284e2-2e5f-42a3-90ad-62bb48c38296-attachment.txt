@@ -1,0 +1,13 @@
+Response JSON: {
+  bookingid: 3397,
+  booking: {
+    firstname: 'Jim',
+    lastname: 'Brown',
+    totalprice: 111,
+    depositpaid: true,
+    bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+    additionalneeds: 'Breakfast'
+  }
+}
+Booking ID: 3397
+Booking details page loaded for booking ID: 3397

@@ -1,0 +1,40 @@
+Created User ID: 930
+Response: {
+  name: 'John',
+  job: 'QA Engineer',
+  id: '930',
+  createdAt: '2026-05-01T04:34:26.510Z',
+  _meta: {
+    powered_by: 'ReqRes',
+    docs_url: 'https://app.reqres.in/documentation',
+    upgrade_url: 'https://app.reqres.in/upgrade',
+    example_url: 'https://app.reqres.in/examples/notes-app',
+    variant: 'v1_a',
+    message: 'Your data persists here. Add auth, logs, and custom schemas to build a real backend.',
+    cta: {
+      label: 'See example app',
+      url: 'https://app.reqres.in/examples/notes-app'
+    },
+    context: 'legacy_success'
+  }
+}
+Status: 201
+Put Response: {
+  name: 'John UpdatedPut',
+  job: 'Senior QA EngineerPut',
+  updatedAt: '2026-05-01T04:34:26.950Z',
+  _meta: {
+    powered_by: 'ReqRes',
+    docs_url: 'https://app.reqres.in/documentation',
+    upgrade_url: 'https://app.reqres.in/upgrade',
+    example_url: 'https://app.reqres.in/examples/notes-app',
+    variant: 'v1_a',
+    message: 'Your data persists here. Add auth, logs, and custom schemas to build a real backend.',
+    cta: {
+      label: 'See example app',
+      url: 'https://app.reqres.in/examples/notes-app'
+    },
+    context: 'legacy_success'
+  }
+}
+Put Status: 200

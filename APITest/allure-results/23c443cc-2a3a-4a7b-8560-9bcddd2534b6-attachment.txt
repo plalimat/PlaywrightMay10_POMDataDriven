@@ -1,0 +1,15 @@
+Booking ID: 907
+Response JSON: {
+  bookingid: 907,
+  booking: {
+    firstname: 'John',
+    lastname: 'Doe',
+    totalprice: 1000,
+    depositpaid: true,
+    bookingdates: { checkin: '2026-04-27', checkout: '2026-04-27' },
+    additionalneeds: 'Breakfast'
+  }
+}
+200
+OK
+Auth Token: 095fa9c7ec4f2a7

@@ -1,0 +1,11 @@
+{
+  bookingid: 3141,
+  booking: {
+    firstname: 'John',
+    lastname: 'Doe',
+    totalprice: 1000,
+    depositpaid: true,
+    bookingdates: { checkin: '2024-01-01', checkout: '2024-01-05' },
+    additionalneeds: 'Breakfast'
+  }
+}
